@@ -2,49 +2,49 @@
   "schema": 1,
   "suite": "cgm-testsuite",
   "oracle": {
-    "engine": "cgm-rs",
+    "engine": "claricle/cgm (Cgm::Binary::Parser)",
     "framing": "ISO/IEC 8632-3 element framing"
   },
   "fixtures": {
     "synthetic/long-form-headers.cgm": {
-      "sha256": "69be2a459ad425dcb98c8911e2516e5240fde7a9575fe07133e6a59cba3e06ae",
-      "size": 786,
+      "sha256": "d6ebb5fc8be848936024e920548afad06b845e1ed8913878edde91e6f3b3584c",
+      "size": 82,
       "status": "ok",
-      "elements": 4
+      "elements": 5
     },
     "synthetic/minimal-picture.cgm": {
-      "sha256": "31c0d6c5cf2e5b0eb647c8499065f7931e16ae925523b1a17fcfc2eaa77ae572",
-      "size": 18,
+      "sha256": "c17881970d1d60e610539c6743877b3eb2c808802aff582c1229a098f0582f6d",
+      "size": 24,
       "status": "ok",
       "elements": 6
     },
     "synthetic/odd-length-params.cgm": {
-      "sha256": "356ef2f0413f6efb4e3cec51e9b5cfcb7654175ab3a3fed207e1de933b47c941",
+      "sha256": "982cee3061fc96f20d7769b62bfd6ea05c0de5fc0d812945e1502e0316862064",
       "size": 18,
-      "status": "ok",
-      "elements": 3
-    },
-    "synthetic/precision-switches.cgm": {
-      "sha256": "18caaeea3a1ef610064cc93c90cadb4c9406488bd165c1b23f50335069fd3360",
-      "size": 20,
       "status": "ok",
       "elements": 5
     },
+    "synthetic/precision-switches.cgm": {
+      "sha256": "199e39300b8b581e2883fc14c4dab4d2f528a2ff6831fb6d58aaa2caf7d4126c",
+      "size": 30,
+      "status": "ok",
+      "elements": 6
+    },
     "synthetic/truncated-header.cgm": {
-      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "sha256": "c555eab45d08845ae9f10d452a99bfcb06f74a50b988fe7e48dd323789b88ee3",
       "size": 1,
       "status": "error",
       "error": "typed parse error"
     },
-    "synthetic/truncated-long-form.cgm": {
-      "sha256": "b80f847c1be3bcfd8cc851341f6c52870e189395af635dc024f26f14c0d974df",
-      "size": 3,
+    "synthetic/truncated-parameters.cgm": {
+      "sha256": "270e1ef6288d08911ab7bbf395e83d3cae8b249e6956f80e957cb2d4e058aa09",
+      "size": 4,
       "status": "error",
       "error": "typed parse error"
     },
-    "synthetic/truncated-parameters.cgm": {
-      "sha256": "fb5bfd4b9213125eaaf93e646171504bc480d3a29a14bb5eea49cdfa24f7f956",
-      "size": 4,
+    "synthetic/truncated-partition.cgm": {
+      "sha256": "ecc6886e64a53d835e6201f02f465a5a7eddc0ff78ebe3eb40fb484b53f54c0d",
+      "size": 6,
       "status": "error",
       "error": "typed parse error"
     }
